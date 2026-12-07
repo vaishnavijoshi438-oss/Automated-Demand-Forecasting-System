@@ -1,0 +1,961 @@
+date,store,sku,product_name,category,forecast_units
+2026-01-01,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.1
+2026-01-02,Ahilyanagar,SKU001,Rice 5kg,Grocery,0.98
+2026-01-03,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.01
+2026-01-04,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.19
+2026-01-05,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.11
+2026-01-06,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.06
+2026-01-07,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.09
+2026-01-08,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.07
+2026-01-09,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.18
+2026-01-10,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.2
+2026-01-11,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.38
+2026-01-12,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.26
+2026-01-13,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.1
+2026-01-14,Ahilyanagar,SKU001,Rice 5kg,Grocery,0.99
+2026-01-15,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.04
+2026-01-16,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.04
+2026-01-17,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.09
+2026-01-18,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.3
+2026-01-19,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.25
+2026-01-20,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.21
+2026-01-21,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.04
+2026-01-22,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.09
+2026-01-23,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.01
+2026-01-24,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.0
+2026-01-25,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.12
+2026-01-26,Ahilyanagar,SKU001,Rice 5kg,Grocery,1.02
+2026-01-27,Ahilyanagar,SKU001,Rice 5kg,Grocery,0.97
+2026-01-28,Ahilyanagar,SKU001,Rice 5kg,Grocery,0.97
+2026-01-29,Ahilyanagar,SKU001,Rice 5kg,Grocery,0.97
+2026-01-30,Ahilyanagar,SKU001,Rice 5kg,Grocery,0.97
+2026-01-01,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,1.02
+2026-01-02,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.89
+2026-01-03,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.89
+2026-01-04,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.97
+2026-01-05,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.89
+2026-01-06,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.93
+2026-01-07,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.91
+2026-01-08,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.89
+2026-01-09,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.89
+2026-01-10,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.89
+2026-01-11,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.97
+2026-01-12,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.89
+2026-01-13,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.89
+2026-01-14,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.91
+2026-01-15,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.91
+2026-01-16,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.91
+2026-01-17,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.93
+2026-01-18,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.99
+2026-01-19,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.91
+2026-01-20,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.91
+2026-01-21,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.91
+2026-01-22,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.91
+2026-01-23,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.91
+2026-01-24,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.91
+2026-01-25,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.99
+2026-01-26,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.96
+2026-01-27,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.97
+2026-01-28,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.91
+2026-01-29,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.91
+2026-01-30,Ahilyanagar,SKU002,Wheat Flour 5kg,Grocery,0.91
+2026-01-01,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.04
+2026-01-02,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,0.91
+2026-01-03,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,0.86
+2026-01-04,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.03
+2026-01-05,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.06
+2026-01-06,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.06
+2026-01-07,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-08,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-09,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-10,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-11,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.15
+2026-01-12,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-13,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-14,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-15,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-16,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-17,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-18,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.14
+2026-01-19,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-20,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-21,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-22,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-23,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-24,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-25,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.14
+2026-01-26,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-27,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-28,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-29,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-30,Ahilyanagar,SKU003,Cooking Oil 1L,Grocery,1.05
+2026-01-01,Ahilyanagar,SKU004,Milk 1L,Dairy,3.47
+2026-01-02,Ahilyanagar,SKU004,Milk 1L,Dairy,2.86
+2026-01-03,Ahilyanagar,SKU004,Milk 1L,Dairy,1.87
+2026-01-04,Ahilyanagar,SKU004,Milk 1L,Dairy,2.7
+2026-01-05,Ahilyanagar,SKU004,Milk 1L,Dairy,2.87
+2026-01-06,Ahilyanagar,SKU004,Milk 1L,Dairy,3.08
+2026-01-07,Ahilyanagar,SKU004,Milk 1L,Dairy,3.7
+2026-01-08,Ahilyanagar,SKU004,Milk 1L,Dairy,2.97
+2026-01-09,Ahilyanagar,SKU004,Milk 1L,Dairy,2.74
+2026-01-10,Ahilyanagar,SKU004,Milk 1L,Dairy,2.39
+2026-01-11,Ahilyanagar,SKU004,Milk 1L,Dairy,3.82
+2026-01-12,Ahilyanagar,SKU004,Milk 1L,Dairy,2.68
+2026-01-13,Ahilyanagar,SKU004,Milk 1L,Dairy,2.96
+2026-01-14,Ahilyanagar,SKU004,Milk 1L,Dairy,3.06
+2026-01-15,Ahilyanagar,SKU004,Milk 1L,Dairy,3.27
+2026-01-16,Ahilyanagar,SKU004,Milk 1L,Dairy,2.67
+2026-01-17,Ahilyanagar,SKU004,Milk 1L,Dairy,2.53
+2026-01-18,Ahilyanagar,SKU004,Milk 1L,Dairy,2.55
+2026-01-19,Ahilyanagar,SKU004,Milk 1L,Dairy,2.66
+2026-01-20,Ahilyanagar,SKU004,Milk 1L,Dairy,2.84
+2026-01-21,Ahilyanagar,SKU004,Milk 1L,Dairy,3.56
+2026-01-22,Ahilyanagar,SKU004,Milk 1L,Dairy,2.84
+2026-01-23,Ahilyanagar,SKU004,Milk 1L,Dairy,2.56
+2026-01-24,Ahilyanagar,SKU004,Milk 1L,Dairy,2.53
+2026-01-25,Ahilyanagar,SKU004,Milk 1L,Dairy,3.56
+2026-01-26,Ahilyanagar,SKU004,Milk 1L,Dairy,2.6
+2026-01-27,Ahilyanagar,SKU004,Milk 1L,Dairy,2.8
+2026-01-28,Ahilyanagar,SKU004,Milk 1L,Dairy,2.9
+2026-01-29,Ahilyanagar,SKU004,Milk 1L,Dairy,2.78
+2026-01-30,Ahilyanagar,SKU004,Milk 1L,Dairy,2.53
+2026-01-01,Ahilyanagar,SKU005,Tea 500g,Beverages,0.66
+2026-01-02,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-03,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-04,Ahilyanagar,SKU005,Tea 500g,Beverages,0.74
+2026-01-05,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-06,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-07,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-08,Ahilyanagar,SKU005,Tea 500g,Beverages,0.69
+2026-01-09,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-10,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-11,Ahilyanagar,SKU005,Tea 500g,Beverages,0.74
+2026-01-12,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-13,Ahilyanagar,SKU005,Tea 500g,Beverages,0.69
+2026-01-14,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-15,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-16,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-17,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-18,Ahilyanagar,SKU005,Tea 500g,Beverages,0.74
+2026-01-19,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-20,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-21,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-22,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-23,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-24,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-25,Ahilyanagar,SKU005,Tea 500g,Beverages,0.74
+2026-01-26,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-27,Ahilyanagar,SKU005,Tea 500g,Beverages,0.69
+2026-01-28,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-29,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-30,Ahilyanagar,SKU005,Tea 500g,Beverages,0.68
+2026-01-01,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-02,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-03,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-04,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.68
+2026-01-05,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-06,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-07,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-08,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-09,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-10,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-11,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.68
+2026-01-12,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-13,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-14,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-15,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-16,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-17,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-18,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.68
+2026-01-19,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-20,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-21,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-22,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-23,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-24,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-25,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.68
+2026-01-26,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-27,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-28,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-29,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-30,Ahilyanagar,SKU006,Coffee 200g,Beverages,0.61
+2026-01-01,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.91
+2026-01-02,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.78
+2026-01-03,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.77
+2026-01-04,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.84
+2026-01-05,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.89
+2026-01-06,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.89
+2026-01-07,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.89
+2026-01-08,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.82
+2026-01-09,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.88
+2026-01-10,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.88
+2026-01-11,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.95
+2026-01-12,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.88
+2026-01-13,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.88
+2026-01-14,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.82
+2026-01-15,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.88
+2026-01-16,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.88
+2026-01-17,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.88
+2026-01-18,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.95
+2026-01-19,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.88
+2026-01-20,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.88
+2026-01-21,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.82
+2026-01-22,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.88
+2026-01-23,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.88
+2026-01-24,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.88
+2026-01-25,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.95
+2026-01-26,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.88
+2026-01-27,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.88
+2026-01-28,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.88
+2026-01-29,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.82
+2026-01-30,Ahilyanagar,SKU007,Detergent 1kg,Home Care,0.79
+2026-01-01,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.78
+2026-01-02,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.65
+2026-01-03,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.65
+2026-01-04,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.72
+2026-01-05,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.65
+2026-01-06,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.65
+2026-01-07,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.65
+2026-01-08,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.65
+2026-01-09,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.65
+2026-01-10,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.65
+2026-01-11,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.72
+2026-01-12,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.65
+2026-01-13,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.65
+2026-01-14,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.72
+2026-01-15,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.72
+2026-01-16,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.72
+2026-01-17,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.72
+2026-01-18,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.8
+2026-01-19,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.74
+2026-01-20,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.74
+2026-01-21,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.74
+2026-01-22,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.74
+2026-01-23,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.74
+2026-01-24,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.76
+2026-01-25,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.83
+2026-01-26,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.76
+2026-01-27,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.74
+2026-01-28,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.65
+2026-01-29,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.65
+2026-01-30,Ahilyanagar,SKU008,Shampoo  sachet pack,Personal Care,0.65
+2026-01-01,Mumbai West,SKU001,Rice 5kg,Grocery,1.98
+2026-01-02,Mumbai West,SKU001,Rice 5kg,Grocery,1.83
+2026-01-03,Mumbai West,SKU001,Rice 5kg,Grocery,1.76
+2026-01-04,Mumbai West,SKU001,Rice 5kg,Grocery,1.99
+2026-01-05,Mumbai West,SKU001,Rice 5kg,Grocery,2.1
+2026-01-06,Mumbai West,SKU001,Rice 5kg,Grocery,1.78
+2026-01-07,Mumbai West,SKU001,Rice 5kg,Grocery,1.98
+2026-01-08,Mumbai West,SKU001,Rice 5kg,Grocery,1.84
+2026-01-09,Mumbai West,SKU001,Rice 5kg,Grocery,1.85
+2026-01-10,Mumbai West,SKU001,Rice 5kg,Grocery,1.91
+2026-01-11,Mumbai West,SKU001,Rice 5kg,Grocery,2.05
+2026-01-12,Mumbai West,SKU001,Rice 5kg,Grocery,2.11
+2026-01-13,Mumbai West,SKU001,Rice 5kg,Grocery,2.21
+2026-01-14,Mumbai West,SKU001,Rice 5kg,Grocery,2.13
+2026-01-15,Mumbai West,SKU001,Rice 5kg,Grocery,2.05
+2026-01-16,Mumbai West,SKU001,Rice 5kg,Grocery,1.9
+2026-01-17,Mumbai West,SKU001,Rice 5kg,Grocery,2.1
+2026-01-18,Mumbai West,SKU001,Rice 5kg,Grocery,2.13
+2026-01-19,Mumbai West,SKU001,Rice 5kg,Grocery,2.2
+2026-01-20,Mumbai West,SKU001,Rice 5kg,Grocery,2.06
+2026-01-21,Mumbai West,SKU001,Rice 5kg,Grocery,2.04
+2026-01-22,Mumbai West,SKU001,Rice 5kg,Grocery,2.05
+2026-01-23,Mumbai West,SKU001,Rice 5kg,Grocery,1.89
+2026-01-24,Mumbai West,SKU001,Rice 5kg,Grocery,2.01
+2026-01-25,Mumbai West,SKU001,Rice 5kg,Grocery,2.11
+2026-01-26,Mumbai West,SKU001,Rice 5kg,Grocery,2.17
+2026-01-27,Mumbai West,SKU001,Rice 5kg,Grocery,2.16
+2026-01-28,Mumbai West,SKU001,Rice 5kg,Grocery,2.0
+2026-01-29,Mumbai West,SKU001,Rice 5kg,Grocery,1.91
+2026-01-30,Mumbai West,SKU001,Rice 5kg,Grocery,1.86
+2026-01-01,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.64
+2026-01-02,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.64
+2026-01-03,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.73
+2026-01-04,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.77
+2026-01-05,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,2.21
+2026-01-06,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.86
+2026-01-07,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.91
+2026-01-08,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.86
+2026-01-09,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.68
+2026-01-10,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.68
+2026-01-11,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.89
+2026-01-12,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,2.03
+2026-01-13,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,2.16
+2026-01-14,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,2.16
+2026-01-15,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.98
+2026-01-16,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.87
+2026-01-17,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.87
+2026-01-18,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.92
+2026-01-19,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,2.03
+2026-01-20,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,2.02
+2026-01-21,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,2.0
+2026-01-22,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.84
+2026-01-23,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.74
+2026-01-24,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.74
+2026-01-25,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.94
+2026-01-26,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.99
+2026-01-27,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,2.02
+2026-01-28,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,2.02
+2026-01-29,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.84
+2026-01-30,Mumbai West,SKU002,Wheat Flour 5kg,Grocery,1.79
+2026-01-01,Mumbai West,SKU003,Cooking Oil 1L,Grocery,1.83
+2026-01-02,Mumbai West,SKU003,Cooking Oil 1L,Grocery,1.65
+2026-01-03,Mumbai West,SKU003,Cooking Oil 1L,Grocery,1.84
+2026-01-04,Mumbai West,SKU003,Cooking Oil 1L,Grocery,1.64
+2026-01-05,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.1
+2026-01-06,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.68
+2026-01-07,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.57
+2026-01-08,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.25
+2026-01-09,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.11
+2026-01-10,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.16
+2026-01-11,Mumbai West,SKU003,Cooking Oil 1L,Grocery,1.96
+2026-01-12,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.64
+2026-01-13,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.52
+2026-01-14,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.52
+2026-01-15,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.37
+2026-01-16,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.3
+2026-01-17,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.3
+2026-01-18,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.25
+2026-01-19,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.49
+2026-01-20,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.61
+2026-01-21,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.59
+2026-01-22,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.34
+2026-01-23,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.26
+2026-01-24,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.26
+2026-01-25,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.12
+2026-01-26,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.35
+2026-01-27,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.31
+2026-01-28,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.31
+2026-01-29,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.22
+2026-01-30,Mumbai West,SKU003,Cooking Oil 1L,Grocery,2.15
+2026-01-01,Mumbai West,SKU004,Milk 1L,Dairy,3.45
+2026-01-02,Mumbai West,SKU004,Milk 1L,Dairy,3.9
+2026-01-03,Mumbai West,SKU004,Milk 1L,Dairy,3.53
+2026-01-04,Mumbai West,SKU004,Milk 1L,Dairy,3.47
+2026-01-05,Mumbai West,SKU004,Milk 1L,Dairy,4.03
+2026-01-06,Mumbai West,SKU004,Milk 1L,Dairy,3.98
+2026-01-07,Mumbai West,SKU004,Milk 1L,Dairy,4.05
+2026-01-08,Mumbai West,SKU004,Milk 1L,Dairy,4.95
+2026-01-09,Mumbai West,SKU004,Milk 1L,Dairy,5.21
+2026-01-10,Mumbai West,SKU004,Milk 1L,Dairy,4.65
+2026-01-11,Mumbai West,SKU004,Milk 1L,Dairy,4.59
+2026-01-12,Mumbai West,SKU004,Milk 1L,Dairy,4.09
+2026-01-13,Mumbai West,SKU004,Milk 1L,Dairy,4.02
+2026-01-14,Mumbai West,SKU004,Milk 1L,Dairy,4.14
+2026-01-15,Mumbai West,SKU004,Milk 1L,Dairy,4.92
+2026-01-16,Mumbai West,SKU004,Milk 1L,Dairy,4.88
+2026-01-17,Mumbai West,SKU004,Milk 1L,Dairy,4.74
+2026-01-18,Mumbai West,SKU004,Milk 1L,Dairy,4.31
+2026-01-19,Mumbai West,SKU004,Milk 1L,Dairy,3.96
+2026-01-20,Mumbai West,SKU004,Milk 1L,Dairy,4.0
+2026-01-21,Mumbai West,SKU004,Milk 1L,Dairy,4.18
+2026-01-22,Mumbai West,SKU004,Milk 1L,Dairy,5.08
+2026-01-23,Mumbai West,SKU004,Milk 1L,Dairy,4.93
+2026-01-24,Mumbai West,SKU004,Milk 1L,Dairy,4.28
+2026-01-25,Mumbai West,SKU004,Milk 1L,Dairy,5.17
+2026-01-26,Mumbai West,SKU004,Milk 1L,Dairy,4.19
+2026-01-27,Mumbai West,SKU004,Milk 1L,Dairy,4.39
+2026-01-28,Mumbai West,SKU004,Milk 1L,Dairy,4.25
+2026-01-29,Mumbai West,SKU004,Milk 1L,Dairy,4.48
+2026-01-30,Mumbai West,SKU004,Milk 1L,Dairy,5.1
+2026-01-01,Mumbai West,SKU005,Tea 500g,Beverages,1.24
+2026-01-02,Mumbai West,SKU005,Tea 500g,Beverages,1.24
+2026-01-03,Mumbai West,SKU005,Tea 500g,Beverages,1.24
+2026-01-04,Mumbai West,SKU005,Tea 500g,Beverages,1.33
+2026-01-05,Mumbai West,SKU005,Tea 500g,Beverages,1.26
+2026-01-06,Mumbai West,SKU005,Tea 500g,Beverages,1.32
+2026-01-07,Mumbai West,SKU005,Tea 500g,Beverages,1.39
+2026-01-08,Mumbai West,SKU005,Tea 500g,Beverages,1.38
+2026-01-09,Mumbai West,SKU005,Tea 500g,Beverages,1.19
+2026-01-10,Mumbai West,SKU005,Tea 500g,Beverages,1.11
+2026-01-11,Mumbai West,SKU005,Tea 500g,Beverages,1.13
+2026-01-12,Mumbai West,SKU005,Tea 500g,Beverages,1.18
+2026-01-13,Mumbai West,SKU005,Tea 500g,Beverages,1.23
+2026-01-14,Mumbai West,SKU005,Tea 500g,Beverages,1.23
+2026-01-15,Mumbai West,SKU005,Tea 500g,Beverages,1.21
+2026-01-16,Mumbai West,SKU005,Tea 500g,Beverages,1.19
+2026-01-17,Mumbai West,SKU005,Tea 500g,Beverages,1.18
+2026-01-18,Mumbai West,SKU005,Tea 500g,Beverages,1.21
+2026-01-19,Mumbai West,SKU005,Tea 500g,Beverages,1.19
+2026-01-20,Mumbai West,SKU005,Tea 500g,Beverages,1.28
+2026-01-21,Mumbai West,SKU005,Tea 500g,Beverages,1.2
+2026-01-22,Mumbai West,SKU005,Tea 500g,Beverages,1.15
+2026-01-23,Mumbai West,SKU005,Tea 500g,Beverages,1.09
+2026-01-24,Mumbai West,SKU005,Tea 500g,Beverages,1.09
+2026-01-25,Mumbai West,SKU005,Tea 500g,Beverages,1.11
+2026-01-26,Mumbai West,SKU005,Tea 500g,Beverages,1.13
+2026-01-27,Mumbai West,SKU005,Tea 500g,Beverages,1.2
+2026-01-28,Mumbai West,SKU005,Tea 500g,Beverages,1.12
+2026-01-29,Mumbai West,SKU005,Tea 500g,Beverages,1.09
+2026-01-30,Mumbai West,SKU005,Tea 500g,Beverages,1.09
+2026-01-01,Mumbai West,SKU006,Coffee 200g,Beverages,1.03
+2026-01-02,Mumbai West,SKU006,Coffee 200g,Beverages,1.02
+2026-01-03,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-04,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-05,Mumbai West,SKU006,Coffee 200g,Beverages,1.05
+2026-01-06,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-07,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-08,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-09,Mumbai West,SKU006,Coffee 200g,Beverages,1.05
+2026-01-10,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-11,Mumbai West,SKU006,Coffee 200g,Beverages,1.05
+2026-01-12,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-13,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-14,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-15,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-16,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-17,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-18,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-19,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-20,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-21,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-22,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-23,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-24,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-25,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-26,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-27,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-28,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-29,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-30,Mumbai West,SKU006,Coffee 200g,Beverages,1.01
+2026-01-01,Mumbai West,SKU007,Detergent 1kg,Home Care,1.34
+2026-01-02,Mumbai West,SKU007,Detergent 1kg,Home Care,1.28
+2026-01-03,Mumbai West,SKU007,Detergent 1kg,Home Care,1.28
+2026-01-04,Mumbai West,SKU007,Detergent 1kg,Home Care,1.28
+2026-01-05,Mumbai West,SKU007,Detergent 1kg,Home Care,1.42
+2026-01-06,Mumbai West,SKU007,Detergent 1kg,Home Care,1.42
+2026-01-07,Mumbai West,SKU007,Detergent 1kg,Home Care,1.43
+2026-01-08,Mumbai West,SKU007,Detergent 1kg,Home Care,1.44
+2026-01-09,Mumbai West,SKU007,Detergent 1kg,Home Care,1.44
+2026-01-10,Mumbai West,SKU007,Detergent 1kg,Home Care,1.43
+2026-01-11,Mumbai West,SKU007,Detergent 1kg,Home Care,1.49
+2026-01-12,Mumbai West,SKU007,Detergent 1kg,Home Care,1.52
+2026-01-13,Mumbai West,SKU007,Detergent 1kg,Home Care,1.58
+2026-01-14,Mumbai West,SKU007,Detergent 1kg,Home Care,1.58
+2026-01-15,Mumbai West,SKU007,Detergent 1kg,Home Care,1.5
+2026-01-16,Mumbai West,SKU007,Detergent 1kg,Home Care,1.52
+2026-01-17,Mumbai West,SKU007,Detergent 1kg,Home Care,1.52
+2026-01-18,Mumbai West,SKU007,Detergent 1kg,Home Care,1.52
+2026-01-19,Mumbai West,SKU007,Detergent 1kg,Home Care,1.52
+2026-01-20,Mumbai West,SKU007,Detergent 1kg,Home Care,1.52
+2026-01-21,Mumbai West,SKU007,Detergent 1kg,Home Care,1.44
+2026-01-22,Mumbai West,SKU007,Detergent 1kg,Home Care,1.42
+2026-01-23,Mumbai West,SKU007,Detergent 1kg,Home Care,1.41
+2026-01-24,Mumbai West,SKU007,Detergent 1kg,Home Care,1.29
+2026-01-25,Mumbai West,SKU007,Detergent 1kg,Home Care,1.41
+2026-01-26,Mumbai West,SKU007,Detergent 1kg,Home Care,1.45
+2026-01-27,Mumbai West,SKU007,Detergent 1kg,Home Care,1.45
+2026-01-28,Mumbai West,SKU007,Detergent 1kg,Home Care,1.33
+2026-01-29,Mumbai West,SKU007,Detergent 1kg,Home Care,1.32
+2026-01-30,Mumbai West,SKU007,Detergent 1kg,Home Care,1.32
+2026-01-01,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.37
+2026-01-02,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.31
+2026-01-03,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.31
+2026-01-04,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.31
+2026-01-05,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.31
+2026-01-06,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.31
+2026-01-07,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.2
+2026-01-08,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.2
+2026-01-09,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.2
+2026-01-10,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.13
+2026-01-11,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.16
+2026-01-12,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.12
+2026-01-13,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.16
+2026-01-14,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.16
+2026-01-15,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.11
+2026-01-16,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.11
+2026-01-17,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.11
+2026-01-18,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.12
+2026-01-19,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.12
+2026-01-20,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.12
+2026-01-21,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.13
+2026-01-22,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.15
+2026-01-23,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.15
+2026-01-24,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.2
+2026-01-25,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.2
+2026-01-26,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.15
+2026-01-27,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.15
+2026-01-28,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.12
+2026-01-29,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.12
+2026-01-30,Mumbai West,SKU008,Shampoo  sachet pack,Personal Care,1.12
+2026-01-01,Nashik Road,SKU001,Rice 5kg,Grocery,1.36
+2026-01-02,Nashik Road,SKU001,Rice 5kg,Grocery,1.21
+2026-01-03,Nashik Road,SKU001,Rice 5kg,Grocery,1.21
+2026-01-04,Nashik Road,SKU001,Rice 5kg,Grocery,1.45
+2026-01-05,Nashik Road,SKU001,Rice 5kg,Grocery,1.2
+2026-01-06,Nashik Road,SKU001,Rice 5kg,Grocery,1.15
+2026-01-07,Nashik Road,SKU001,Rice 5kg,Grocery,1.18
+2026-01-08,Nashik Road,SKU001,Rice 5kg,Grocery,1.13
+2026-01-09,Nashik Road,SKU001,Rice 5kg,Grocery,1.13
+2026-01-10,Nashik Road,SKU001,Rice 5kg,Grocery,1.15
+2026-01-11,Nashik Road,SKU001,Rice 5kg,Grocery,1.32
+2026-01-12,Nashik Road,SKU001,Rice 5kg,Grocery,1.29
+2026-01-13,Nashik Road,SKU001,Rice 5kg,Grocery,1.35
+2026-01-14,Nashik Road,SKU001,Rice 5kg,Grocery,1.33
+2026-01-15,Nashik Road,SKU001,Rice 5kg,Grocery,1.21
+2026-01-16,Nashik Road,SKU001,Rice 5kg,Grocery,1.32
+2026-01-17,Nashik Road,SKU001,Rice 5kg,Grocery,1.34
+2026-01-18,Nashik Road,SKU001,Rice 5kg,Grocery,1.38
+2026-01-19,Nashik Road,SKU001,Rice 5kg,Grocery,1.41
+2026-01-20,Nashik Road,SKU001,Rice 5kg,Grocery,1.4
+2026-01-21,Nashik Road,SKU001,Rice 5kg,Grocery,1.33
+2026-01-22,Nashik Road,SKU001,Rice 5kg,Grocery,1.33
+2026-01-23,Nashik Road,SKU001,Rice 5kg,Grocery,1.34
+2026-01-24,Nashik Road,SKU001,Rice 5kg,Grocery,1.37
+2026-01-25,Nashik Road,SKU001,Rice 5kg,Grocery,1.38
+2026-01-26,Nashik Road,SKU001,Rice 5kg,Grocery,1.38
+2026-01-27,Nashik Road,SKU001,Rice 5kg,Grocery,1.38
+2026-01-28,Nashik Road,SKU001,Rice 5kg,Grocery,1.33
+2026-01-29,Nashik Road,SKU001,Rice 5kg,Grocery,1.21
+2026-01-30,Nashik Road,SKU001,Rice 5kg,Grocery,1.21
+2026-01-01,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,1.19
+2026-01-02,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,1.07
+2026-01-03,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,1.08
+2026-01-04,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,1.02
+2026-01-05,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,1.01
+2026-01-06,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,1.02
+2026-01-07,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.98
+2026-01-08,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.99
+2026-01-09,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.95
+2026-01-10,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.99
+2026-01-11,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.9
+2026-01-12,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.98
+2026-01-13,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.9
+2026-01-14,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.97
+2026-01-15,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.89
+2026-01-16,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.89
+2026-01-17,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.89
+2026-01-18,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.9
+2026-01-19,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.97
+2026-01-20,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.97
+2026-01-21,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.98
+2026-01-22,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.98
+2026-01-23,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.98
+2026-01-24,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.98
+2026-01-25,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.99
+2026-01-26,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.99
+2026-01-27,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,1.01
+2026-01-28,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,0.99
+2026-01-29,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,1.07
+2026-01-30,Nashik Road,SKU002,Wheat Flour 5kg,Grocery,1.07
+2026-01-01,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.33
+2026-01-02,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.31
+2026-01-03,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.28
+2026-01-04,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.4
+2026-01-05,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.51
+2026-01-06,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.6
+2026-01-07,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.6
+2026-01-08,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.47
+2026-01-09,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.43
+2026-01-10,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.43
+2026-01-11,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.48
+2026-01-12,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.55
+2026-01-13,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.63
+2026-01-14,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.61
+2026-01-15,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.61
+2026-01-16,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.61
+2026-01-17,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.61
+2026-01-18,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.67
+2026-01-19,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.62
+2026-01-20,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.63
+2026-01-21,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.61
+2026-01-22,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.66
+2026-01-23,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.66
+2026-01-24,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.61
+2026-01-25,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.65
+2026-01-26,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.67
+2026-01-27,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.7
+2026-01-28,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.64
+2026-01-29,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.64
+2026-01-30,Nashik Road,SKU003,Cooking Oil 1L,Grocery,1.64
+2026-01-01,Nashik Road,SKU004,Milk 1L,Dairy,2.28
+2026-01-02,Nashik Road,SKU004,Milk 1L,Dairy,2.33
+2026-01-03,Nashik Road,SKU004,Milk 1L,Dairy,2.39
+2026-01-04,Nashik Road,SKU004,Milk 1L,Dairy,2.43
+2026-01-05,Nashik Road,SKU004,Milk 1L,Dairy,2.64
+2026-01-06,Nashik Road,SKU004,Milk 1L,Dairy,3.24
+2026-01-07,Nashik Road,SKU004,Milk 1L,Dairy,3.45
+2026-01-08,Nashik Road,SKU004,Milk 1L,Dairy,2.57
+2026-01-09,Nashik Road,SKU004,Milk 1L,Dairy,3.26
+2026-01-10,Nashik Road,SKU004,Milk 1L,Dairy,2.75
+2026-01-11,Nashik Road,SKU004,Milk 1L,Dairy,2.54
+2026-01-12,Nashik Road,SKU004,Milk 1L,Dairy,2.93
+2026-01-13,Nashik Road,SKU004,Milk 1L,Dairy,3.11
+2026-01-14,Nashik Road,SKU004,Milk 1L,Dairy,3.3
+2026-01-15,Nashik Road,SKU004,Milk 1L,Dairy,2.76
+2026-01-16,Nashik Road,SKU004,Milk 1L,Dairy,3.3
+2026-01-17,Nashik Road,SKU004,Milk 1L,Dairy,3.3
+2026-01-18,Nashik Road,SKU004,Milk 1L,Dairy,3.56
+2026-01-19,Nashik Road,SKU004,Milk 1L,Dairy,2.94
+2026-01-20,Nashik Road,SKU004,Milk 1L,Dairy,2.94
+2026-01-21,Nashik Road,SKU004,Milk 1L,Dairy,2.85
+2026-01-22,Nashik Road,SKU004,Milk 1L,Dairy,2.74
+2026-01-23,Nashik Road,SKU004,Milk 1L,Dairy,2.74
+2026-01-24,Nashik Road,SKU004,Milk 1L,Dairy,2.62
+2026-01-25,Nashik Road,SKU004,Milk 1L,Dairy,3.5
+2026-01-26,Nashik Road,SKU004,Milk 1L,Dairy,2.87
+2026-01-27,Nashik Road,SKU004,Milk 1L,Dairy,2.86
+2026-01-28,Nashik Road,SKU004,Milk 1L,Dairy,2.87
+2026-01-29,Nashik Road,SKU004,Milk 1L,Dairy,2.78
+2026-01-30,Nashik Road,SKU004,Milk 1L,Dairy,2.74
+2026-01-01,Nashik Road,SKU005,Tea 500g,Beverages,0.92
+2026-01-02,Nashik Road,SKU005,Tea 500g,Beverages,0.92
+2026-01-03,Nashik Road,SKU005,Tea 500g,Beverages,0.92
+2026-01-04,Nashik Road,SKU005,Tea 500g,Beverages,0.92
+2026-01-05,Nashik Road,SKU005,Tea 500g,Beverages,0.94
+2026-01-06,Nashik Road,SKU005,Tea 500g,Beverages,0.95
+2026-01-07,Nashik Road,SKU005,Tea 500g,Beverages,0.92
+2026-01-08,Nashik Road,SKU005,Tea 500g,Beverages,0.94
+2026-01-09,Nashik Road,SKU005,Tea 500g,Beverages,0.86
+2026-01-10,Nashik Road,SKU005,Tea 500g,Beverages,0.86
+2026-01-11,Nashik Road,SKU005,Tea 500g,Beverages,0.88
+2026-01-12,Nashik Road,SKU005,Tea 500g,Beverages,0.86
+2026-01-13,Nashik Road,SKU005,Tea 500g,Beverages,0.88
+2026-01-14,Nashik Road,SKU005,Tea 500g,Beverages,0.86
+2026-01-15,Nashik Road,SKU005,Tea 500g,Beverages,0.94
+2026-01-16,Nashik Road,SKU005,Tea 500g,Beverages,0.88
+2026-01-17,Nashik Road,SKU005,Tea 500g,Beverages,0.84
+2026-01-18,Nashik Road,SKU005,Tea 500g,Beverages,0.86
+2026-01-19,Nashik Road,SKU005,Tea 500g,Beverages,0.89
+2026-01-20,Nashik Road,SKU005,Tea 500g,Beverages,0.88
+2026-01-21,Nashik Road,SKU005,Tea 500g,Beverages,0.86
+2026-01-22,Nashik Road,SKU005,Tea 500g,Beverages,0.88
+2026-01-23,Nashik Road,SKU005,Tea 500g,Beverages,0.84
+2026-01-24,Nashik Road,SKU005,Tea 500g,Beverages,0.86
+2026-01-25,Nashik Road,SKU005,Tea 500g,Beverages,0.84
+2026-01-26,Nashik Road,SKU005,Tea 500g,Beverages,0.86
+2026-01-27,Nashik Road,SKU005,Tea 500g,Beverages,0.86
+2026-01-28,Nashik Road,SKU005,Tea 500g,Beverages,0.86
+2026-01-29,Nashik Road,SKU005,Tea 500g,Beverages,0.86
+2026-01-30,Nashik Road,SKU005,Tea 500g,Beverages,0.86
+2026-01-01,Nashik Road,SKU006,Coffee 200g,Beverages,0.76
+2026-01-02,Nashik Road,SKU006,Coffee 200g,Beverages,0.68
+2026-01-03,Nashik Road,SKU006,Coffee 200g,Beverages,0.68
+2026-01-04,Nashik Road,SKU006,Coffee 200g,Beverages,0.68
+2026-01-05,Nashik Road,SKU006,Coffee 200g,Beverages,0.76
+2026-01-06,Nashik Road,SKU006,Coffee 200g,Beverages,0.78
+2026-01-07,Nashik Road,SKU006,Coffee 200g,Beverages,0.68
+2026-01-08,Nashik Road,SKU006,Coffee 200g,Beverages,0.68
+2026-01-09,Nashik Road,SKU006,Coffee 200g,Beverages,0.68
+2026-01-10,Nashik Road,SKU006,Coffee 200g,Beverages,0.68
+2026-01-11,Nashik Road,SKU006,Coffee 200g,Beverages,0.74
+2026-01-12,Nashik Road,SKU006,Coffee 200g,Beverages,0.76
+2026-01-13,Nashik Road,SKU006,Coffee 200g,Beverages,0.76
+2026-01-14,Nashik Road,SKU006,Coffee 200g,Beverages,0.74
+2026-01-15,Nashik Road,SKU006,Coffee 200g,Beverages,0.74
+2026-01-16,Nashik Road,SKU006,Coffee 200g,Beverages,0.76
+2026-01-17,Nashik Road,SKU006,Coffee 200g,Beverages,0.76
+2026-01-18,Nashik Road,SKU006,Coffee 200g,Beverages,0.74
+2026-01-19,Nashik Road,SKU006,Coffee 200g,Beverages,0.78
+2026-01-20,Nashik Road,SKU006,Coffee 200g,Beverages,0.78
+2026-01-21,Nashik Road,SKU006,Coffee 200g,Beverages,0.74
+2026-01-22,Nashik Road,SKU006,Coffee 200g,Beverages,0.68
+2026-01-23,Nashik Road,SKU006,Coffee 200g,Beverages,0.68
+2026-01-24,Nashik Road,SKU006,Coffee 200g,Beverages,0.68
+2026-01-25,Nashik Road,SKU006,Coffee 200g,Beverages,0.68
+2026-01-26,Nashik Road,SKU006,Coffee 200g,Beverages,0.69
+2026-01-27,Nashik Road,SKU006,Coffee 200g,Beverages,0.69
+2026-01-28,Nashik Road,SKU006,Coffee 200g,Beverages,0.68
+2026-01-29,Nashik Road,SKU006,Coffee 200g,Beverages,0.68
+2026-01-30,Nashik Road,SKU006,Coffee 200g,Beverages,0.68
+2026-01-01,Nashik Road,SKU007,Detergent 1kg,Home Care,1.03
+2026-01-02,Nashik Road,SKU007,Detergent 1kg,Home Care,0.92
+2026-01-03,Nashik Road,SKU007,Detergent 1kg,Home Care,0.84
+2026-01-04,Nashik Road,SKU007,Detergent 1kg,Home Care,0.84
+2026-01-05,Nashik Road,SKU007,Detergent 1kg,Home Care,0.97
+2026-01-06,Nashik Road,SKU007,Detergent 1kg,Home Care,0.97
+2026-01-07,Nashik Road,SKU007,Detergent 1kg,Home Care,0.95
+2026-01-08,Nashik Road,SKU007,Detergent 1kg,Home Care,1.01
+2026-01-09,Nashik Road,SKU007,Detergent 1kg,Home Care,1.01
+2026-01-10,Nashik Road,SKU007,Detergent 1kg,Home Care,1.02
+2026-01-11,Nashik Road,SKU007,Detergent 1kg,Home Care,1.01
+2026-01-12,Nashik Road,SKU007,Detergent 1kg,Home Care,1.01
+2026-01-13,Nashik Road,SKU007,Detergent 1kg,Home Care,1.01
+2026-01-14,Nashik Road,SKU007,Detergent 1kg,Home Care,1.0
+2026-01-15,Nashik Road,SKU007,Detergent 1kg,Home Care,1.0
+2026-01-16,Nashik Road,SKU007,Detergent 1kg,Home Care,1.0
+2026-01-17,Nashik Road,SKU007,Detergent 1kg,Home Care,1.01
+2026-01-18,Nashik Road,SKU007,Detergent 1kg,Home Care,1.01
+2026-01-19,Nashik Road,SKU007,Detergent 1kg,Home Care,1.02
+2026-01-20,Nashik Road,SKU007,Detergent 1kg,Home Care,1.02
+2026-01-21,Nashik Road,SKU007,Detergent 1kg,Home Care,1.0
+2026-01-22,Nashik Road,SKU007,Detergent 1kg,Home Care,1.0
+2026-01-23,Nashik Road,SKU007,Detergent 1kg,Home Care,1.0
+2026-01-24,Nashik Road,SKU007,Detergent 1kg,Home Care,1.0
+2026-01-25,Nashik Road,SKU007,Detergent 1kg,Home Care,1.0
+2026-01-26,Nashik Road,SKU007,Detergent 1kg,Home Care,1.01
+2026-01-27,Nashik Road,SKU007,Detergent 1kg,Home Care,1.01
+2026-01-28,Nashik Road,SKU007,Detergent 1kg,Home Care,1.0
+2026-01-29,Nashik Road,SKU007,Detergent 1kg,Home Care,1.0
+2026-01-30,Nashik Road,SKU007,Detergent 1kg,Home Care,1.0
+2026-01-01,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.91
+2026-01-02,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.79
+2026-01-03,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.79
+2026-01-04,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.72
+2026-01-05,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.8
+2026-01-06,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.88
+2026-01-07,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.86
+2026-01-08,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.86
+2026-01-09,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.86
+2026-01-10,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.78
+2026-01-11,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.78
+2026-01-12,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.86
+2026-01-13,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.88
+2026-01-14,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.84
+2026-01-15,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.86
+2026-01-16,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.86
+2026-01-17,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.86
+2026-01-18,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.86
+2026-01-19,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.88
+2026-01-20,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.88
+2026-01-21,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.86
+2026-01-22,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.86
+2026-01-23,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.86
+2026-01-24,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.86
+2026-01-25,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.86
+2026-01-26,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.88
+2026-01-27,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.88
+2026-01-28,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.86
+2026-01-29,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.86
+2026-01-30,Nashik Road,SKU008,Shampoo  sachet pack,Personal Care,0.86
+2026-01-01,Pune Central,SKU001,Rice 5kg,Grocery,1.61
+2026-01-02,Pune Central,SKU001,Rice 5kg,Grocery,1.68
+2026-01-03,Pune Central,SKU001,Rice 5kg,Grocery,1.77
+2026-01-04,Pune Central,SKU001,Rice 5kg,Grocery,1.86
+2026-01-05,Pune Central,SKU001,Rice 5kg,Grocery,1.76
+2026-01-06,Pune Central,SKU001,Rice 5kg,Grocery,1.7
+2026-01-07,Pune Central,SKU001,Rice 5kg,Grocery,1.68
+2026-01-08,Pune Central,SKU001,Rice 5kg,Grocery,1.77
+2026-01-09,Pune Central,SKU001,Rice 5kg,Grocery,1.78
+2026-01-10,Pune Central,SKU001,Rice 5kg,Grocery,1.92
+2026-01-11,Pune Central,SKU001,Rice 5kg,Grocery,1.87
+2026-01-12,Pune Central,SKU001,Rice 5kg,Grocery,1.82
+2026-01-13,Pune Central,SKU001,Rice 5kg,Grocery,1.78
+2026-01-14,Pune Central,SKU001,Rice 5kg,Grocery,1.62
+2026-01-15,Pune Central,SKU001,Rice 5kg,Grocery,1.66
+2026-01-16,Pune Central,SKU001,Rice 5kg,Grocery,1.72
+2026-01-17,Pune Central,SKU001,Rice 5kg,Grocery,1.73
+2026-01-18,Pune Central,SKU001,Rice 5kg,Grocery,1.81
+2026-01-19,Pune Central,SKU001,Rice 5kg,Grocery,1.69
+2026-01-20,Pune Central,SKU001,Rice 5kg,Grocery,1.63
+2026-01-21,Pune Central,SKU001,Rice 5kg,Grocery,1.61
+2026-01-22,Pune Central,SKU001,Rice 5kg,Grocery,1.65
+2026-01-23,Pune Central,SKU001,Rice 5kg,Grocery,1.73
+2026-01-24,Pune Central,SKU001,Rice 5kg,Grocery,1.75
+2026-01-25,Pune Central,SKU001,Rice 5kg,Grocery,1.82
+2026-01-26,Pune Central,SKU001,Rice 5kg,Grocery,1.6
+2026-01-27,Pune Central,SKU001,Rice 5kg,Grocery,1.63
+2026-01-28,Pune Central,SKU001,Rice 5kg,Grocery,1.62
+2026-01-29,Pune Central,SKU001,Rice 5kg,Grocery,1.66
+2026-01-30,Pune Central,SKU001,Rice 5kg,Grocery,1.74
+2026-01-01,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.46
+2026-01-02,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.46
+2026-01-03,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.43
+2026-01-04,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.57
+2026-01-05,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.57
+2026-01-06,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.48
+2026-01-07,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.53
+2026-01-08,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.58
+2026-01-09,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.66
+2026-01-10,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.72
+2026-01-11,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.58
+2026-01-12,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.64
+2026-01-13,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.65
+2026-01-14,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.65
+2026-01-15,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.58
+2026-01-16,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.65
+2026-01-17,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.65
+2026-01-18,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.58
+2026-01-19,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.64
+2026-01-20,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.63
+2026-01-21,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.65
+2026-01-22,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.58
+2026-01-23,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.49
+2026-01-24,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.59
+2026-01-25,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.52
+2026-01-26,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.58
+2026-01-27,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.6
+2026-01-28,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.6
+2026-01-29,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.53
+2026-01-30,Pune Central,SKU002,Wheat Flour 5kg,Grocery,1.61
+2026-01-01,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.84
+2026-01-02,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.95
+2026-01-03,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.96
+2026-01-04,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.7
+2026-01-05,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.8
+2026-01-06,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.74
+2026-01-07,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.82
+2026-01-08,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.93
+2026-01-09,Pune Central,SKU003,Cooking Oil 1L,Grocery,2.14
+2026-01-10,Pune Central,SKU003,Cooking Oil 1L,Grocery,2.29
+2026-01-11,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.9
+2026-01-12,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.97
+2026-01-13,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.94
+2026-01-14,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.86
+2026-01-15,Pune Central,SKU003,Cooking Oil 1L,Grocery,2.05
+2026-01-16,Pune Central,SKU003,Cooking Oil 1L,Grocery,2.2
+2026-01-17,Pune Central,SKU003,Cooking Oil 1L,Grocery,2.2
+2026-01-18,Pune Central,SKU003,Cooking Oil 1L,Grocery,2.14
+2026-01-19,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.97
+2026-01-20,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.95
+2026-01-21,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.82
+2026-01-22,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.93
+2026-01-23,Pune Central,SKU003,Cooking Oil 1L,Grocery,2.17
+2026-01-24,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.91
+2026-01-25,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.92
+2026-01-26,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.76
+2026-01-27,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.79
+2026-01-28,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.79
+2026-01-29,Pune Central,SKU003,Cooking Oil 1L,Grocery,1.85
+2026-01-30,Pune Central,SKU003,Cooking Oil 1L,Grocery,2.01
+2026-01-01,Pune Central,SKU004,Milk 1L,Dairy,4.55
+2026-01-02,Pune Central,SKU004,Milk 1L,Dairy,4.15
+2026-01-03,Pune Central,SKU004,Milk 1L,Dairy,4.35
+2026-01-04,Pune Central,SKU004,Milk 1L,Dairy,4.95
+2026-01-05,Pune Central,SKU004,Milk 1L,Dairy,3.67
+2026-01-06,Pune Central,SKU004,Milk 1L,Dairy,4.25
+2026-01-07,Pune Central,SKU004,Milk 1L,Dairy,3.85
+2026-01-08,Pune Central,SKU004,Milk 1L,Dairy,4.53
+2026-01-09,Pune Central,SKU004,Milk 1L,Dairy,4.46
+2026-01-10,Pune Central,SKU004,Milk 1L,Dairy,5.26
+2026-01-11,Pune Central,SKU004,Milk 1L,Dairy,4.99
+2026-01-12,Pune Central,SKU004,Milk 1L,Dairy,4.14
+2026-01-13,Pune Central,SKU004,Milk 1L,Dairy,3.73
+2026-01-14,Pune Central,SKU004,Milk 1L,Dairy,3.75
+2026-01-15,Pune Central,SKU004,Milk 1L,Dairy,4.67
+2026-01-16,Pune Central,SKU004,Milk 1L,Dairy,5.2
+2026-01-17,Pune Central,SKU004,Milk 1L,Dairy,5.12
+2026-01-18,Pune Central,SKU004,Milk 1L,Dairy,4.82
+2026-01-19,Pune Central,SKU004,Milk 1L,Dairy,3.79
+2026-01-20,Pune Central,SKU004,Milk 1L,Dairy,3.74
+2026-01-21,Pune Central,SKU004,Milk 1L,Dairy,3.9
+2026-01-22,Pune Central,SKU004,Milk 1L,Dairy,4.61
+2026-01-23,Pune Central,SKU004,Milk 1L,Dairy,4.86
+2026-01-24,Pune Central,SKU004,Milk 1L,Dairy,4.62
+2026-01-25,Pune Central,SKU004,Milk 1L,Dairy,5.17
+2026-01-26,Pune Central,SKU004,Milk 1L,Dairy,3.8
+2026-01-27,Pune Central,SKU004,Milk 1L,Dairy,3.91
+2026-01-28,Pune Central,SKU004,Milk 1L,Dairy,3.97
+2026-01-29,Pune Central,SKU004,Milk 1L,Dairy,4.42
+2026-01-30,Pune Central,SKU004,Milk 1L,Dairy,5.34
+2026-01-01,Pune Central,SKU005,Tea 500g,Beverages,1.13
+2026-01-02,Pune Central,SKU005,Tea 500g,Beverages,1.13
+2026-01-03,Pune Central,SKU005,Tea 500g,Beverages,1.13
+2026-01-04,Pune Central,SKU005,Tea 500g,Beverages,1.04
+2026-01-05,Pune Central,SKU005,Tea 500g,Beverages,1.09
+2026-01-06,Pune Central,SKU005,Tea 500g,Beverages,1.09
+2026-01-07,Pune Central,SKU005,Tea 500g,Beverages,1.02
+2026-01-08,Pune Central,SKU005,Tea 500g,Beverages,1.08
+2026-01-09,Pune Central,SKU005,Tea 500g,Beverages,1.09
+2026-01-10,Pune Central,SKU005,Tea 500g,Beverages,1.05
+2026-01-11,Pune Central,SKU005,Tea 500g,Beverages,1.02
+2026-01-12,Pune Central,SKU005,Tea 500g,Beverages,0.98
+2026-01-13,Pune Central,SKU005,Tea 500g,Beverages,0.98
+2026-01-14,Pune Central,SKU005,Tea 500g,Beverages,0.98
+2026-01-15,Pune Central,SKU005,Tea 500g,Beverages,1.01
+2026-01-16,Pune Central,SKU005,Tea 500g,Beverages,1.04
+2026-01-17,Pune Central,SKU005,Tea 500g,Beverages,1.05
+2026-01-18,Pune Central,SKU005,Tea 500g,Beverages,1.02
+2026-01-19,Pune Central,SKU005,Tea 500g,Beverages,0.99
+2026-01-20,Pune Central,SKU005,Tea 500g,Beverages,0.99
+2026-01-21,Pune Central,SKU005,Tea 500g,Beverages,1.0
+2026-01-22,Pune Central,SKU005,Tea 500g,Beverages,1.03
+2026-01-23,Pune Central,SKU005,Tea 500g,Beverages,1.07
+2026-01-24,Pune Central,SKU005,Tea 500g,Beverages,1.06
+2026-01-25,Pune Central,SKU005,Tea 500g,Beverages,1.03
+2026-01-26,Pune Central,SKU005,Tea 500g,Beverages,0.98
+2026-01-27,Pune Central,SKU005,Tea 500g,Beverages,0.99
+2026-01-28,Pune Central,SKU005,Tea 500g,Beverages,0.98
+2026-01-29,Pune Central,SKU005,Tea 500g,Beverages,1.02
+2026-01-30,Pune Central,SKU005,Tea 500g,Beverages,1.06
+2026-01-01,Pune Central,SKU006,Coffee 200g,Beverages,1.19
+2026-01-02,Pune Central,SKU006,Coffee 200g,Beverages,1.14
+2026-01-03,Pune Central,SKU006,Coffee 200g,Beverages,1.29
+2026-01-04,Pune Central,SKU006,Coffee 200g,Beverages,1.28
+2026-01-05,Pune Central,SKU006,Coffee 200g,Beverages,1.2
+2026-01-06,Pune Central,SKU006,Coffee 200g,Beverages,1.19
+2026-01-07,Pune Central,SKU006,Coffee 200g,Beverages,1.27
+2026-01-08,Pune Central,SKU006,Coffee 200g,Beverages,1.28
+2026-01-09,Pune Central,SKU006,Coffee 200g,Beverages,1.25
+2026-01-10,Pune Central,SKU006,Coffee 200g,Beverages,1.23
+2026-01-11,Pune Central,SKU006,Coffee 200g,Beverages,1.21
+2026-01-12,Pune Central,SKU006,Coffee 200g,Beverages,1.28
+2026-01-13,Pune Central,SKU006,Coffee 200g,Beverages,1.26
+2026-01-14,Pune Central,SKU006,Coffee 200g,Beverages,1.12
+2026-01-15,Pune Central,SKU006,Coffee 200g,Beverages,1.06
+2026-01-16,Pune Central,SKU006,Coffee 200g,Beverages,1.08
+2026-01-17,Pune Central,SKU006,Coffee 200g,Beverages,1.07
+2026-01-18,Pune Central,SKU006,Coffee 200g,Beverages,1.02
+2026-01-19,Pune Central,SKU006,Coffee 200g,Beverages,1.11
+2026-01-20,Pune Central,SKU006,Coffee 200g,Beverages,1.01
+2026-01-21,Pune Central,SKU006,Coffee 200g,Beverages,1.01
+2026-01-22,Pune Central,SKU006,Coffee 200g,Beverages,1.03
+2026-01-23,Pune Central,SKU006,Coffee 200g,Beverages,1.02
+2026-01-24,Pune Central,SKU006,Coffee 200g,Beverages,1.0
+2026-01-25,Pune Central,SKU006,Coffee 200g,Beverages,0.97
+2026-01-26,Pune Central,SKU006,Coffee 200g,Beverages,0.92
+2026-01-27,Pune Central,SKU006,Coffee 200g,Beverages,0.91
+2026-01-28,Pune Central,SKU006,Coffee 200g,Beverages,0.9
+2026-01-29,Pune Central,SKU006,Coffee 200g,Beverages,0.94
+2026-01-30,Pune Central,SKU006,Coffee 200g,Beverages,0.98
+2026-01-01,Pune Central,SKU007,Detergent 1kg,Home Care,1.03
+2026-01-02,Pune Central,SKU007,Detergent 1kg,Home Care,0.95
+2026-01-03,Pune Central,SKU007,Detergent 1kg,Home Care,0.95
+2026-01-04,Pune Central,SKU007,Detergent 1kg,Home Care,0.93
+2026-01-05,Pune Central,SKU007,Detergent 1kg,Home Care,1.03
+2026-01-06,Pune Central,SKU007,Detergent 1kg,Home Care,1.01
+2026-01-07,Pune Central,SKU007,Detergent 1kg,Home Care,1.06
+2026-01-08,Pune Central,SKU007,Detergent 1kg,Home Care,1.1
+2026-01-09,Pune Central,SKU007,Detergent 1kg,Home Care,1.2
+2026-01-10,Pune Central,SKU007,Detergent 1kg,Home Care,1.2
+2026-01-11,Pune Central,SKU007,Detergent 1kg,Home Care,1.1
+2026-01-12,Pune Central,SKU007,Detergent 1kg,Home Care,1.07
+2026-01-13,Pune Central,SKU007,Detergent 1kg,Home Care,1.06
+2026-01-14,Pune Central,SKU007,Detergent 1kg,Home Care,1.06
+2026-01-15,Pune Central,SKU007,Detergent 1kg,Home Care,1.1
+2026-01-16,Pune Central,SKU007,Detergent 1kg,Home Care,1.12
+2026-01-17,Pune Central,SKU007,Detergent 1kg,Home Care,1.12
+2026-01-18,Pune Central,SKU007,Detergent 1kg,Home Care,1.1
+2026-01-19,Pune Central,SKU007,Detergent 1kg,Home Care,1.06
+2026-01-20,Pune Central,SKU007,Detergent 1kg,Home Care,1.06
+2026-01-21,Pune Central,SKU007,Detergent 1kg,Home Care,1.06
+2026-01-22,Pune Central,SKU007,Detergent 1kg,Home Care,1.09
+2026-01-23,Pune Central,SKU007,Detergent 1kg,Home Care,1.1
+2026-01-24,Pune Central,SKU007,Detergent 1kg,Home Care,1.13
+2026-01-25,Pune Central,SKU007,Detergent 1kg,Home Care,1.11
+2026-01-26,Pune Central,SKU007,Detergent 1kg,Home Care,1.06
+2026-01-27,Pune Central,SKU007,Detergent 1kg,Home Care,1.06
+2026-01-28,Pune Central,SKU007,Detergent 1kg,Home Care,1.06
+2026-01-29,Pune Central,SKU007,Detergent 1kg,Home Care,1.09
+2026-01-30,Pune Central,SKU007,Detergent 1kg,Home Care,1.13
+2026-01-01,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.11
+2026-01-02,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.01
+2026-01-03,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.01
+2026-01-04,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.03
+2026-01-05,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,0.95
+2026-01-06,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,0.95
+2026-01-07,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,0.95
+2026-01-08,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.02
+2026-01-09,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.06
+2026-01-10,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.07
+2026-01-11,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.04
+2026-01-12,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.01
+2026-01-13,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.0
+2026-01-14,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.0
+2026-01-15,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.03
+2026-01-16,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.06
+2026-01-17,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.06
+2026-01-18,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.02
+2026-01-19,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.01
+2026-01-20,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.0
+2026-01-21,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.0
+2026-01-22,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.04
+2026-01-23,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.08
+2026-01-24,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.08
+2026-01-25,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.06
+2026-01-26,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.01
+2026-01-27,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.0
+2026-01-28,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.0
+2026-01-29,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.04
+2026-01-30,Pune Central,SKU008,Shampoo  sachet pack,Personal Care,1.08
